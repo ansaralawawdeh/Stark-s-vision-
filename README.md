@@ -33,14 +33,9 @@
 - 'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798653110552.jpg
 - 'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798655465287.jpg'
 -  للاطلاع على صور النموذج، مخطط المعمارية، وجدول توصيل الأرجل.
-الديمو 
+رابط الديمو وتقرير والبوستر  
+https://drive.google.com/drive/folders/1-3NlUwQx8DbEZt7-FimHWr46xJBX0lET
 
-تقرير المشروع 
-'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/Stark's%20Vision%20-%20Summary%20Report%20(2)%20(1).pdf
-البرزنتشين
-'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/Starks_Vision_HMK_Club_Final-v6%20(1).docx'
-
----
 
 ## خارطة الطريق
 -  بناء النموذج الأولي واختبار الحساسات والاتصال البلوتوث وربط التطبيق بـ Firebase وبوت التليغرام.
