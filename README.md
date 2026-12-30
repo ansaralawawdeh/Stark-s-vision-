@@ -33,6 +33,11 @@
 - 'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798653110552.jpg
 - 'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798655465287.jpg'
 -  للاطلاع على صور النموذج، مخطط المعمارية، وجدول توصيل الأرجل.
+الديمو 
+
+تقرير المشروع 
+
+البرزنتشين
 
 ---
 
