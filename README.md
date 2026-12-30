@@ -31,8 +31,7 @@
 ## التوثيق والصور
 - راجع مجلد
 -   للاطلاع على صور النموذج، مخطط المعمارية، وجدول توصيل الأرجل
--   .'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798653110552.jpg
-- 'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/1798655465287.jpg'
+-   https://drive.google.com/drive/folders/1-yHWOK3m4y_O1zQI5FhHrzLIBYwVXHyH
 -
 رابط الديمو وتقرير والبوستر  
 https://drive.google.com/drive/folders/1-3NlUwQx8DbEZt7-FimHWr46xJBX0lET
