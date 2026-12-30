@@ -36,8 +36,9 @@
 الديمو 
 
 تقرير المشروع 
-
+'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/Stark's%20Vision%20-%20Summary%20Report%20(2)%20(1).pdf
 البرزنتشين
+'https://github.com/ansaralawawdeh/Stark-s-vision-/blob/main/Starks_Vision_HMK_Club_Final-v6%20(1).docx'
 
 ---
 
