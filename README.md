@@ -47,7 +47,9 @@ https://drive.google.com/drive/folders/1-3NlUwQx8DbEZt7-FimHWr46xJBX0lET
 
 ## فريق العمل
 أنصار العواودة Ansar Alawawadeh 
-قسم السوفت وير(التطبيق والبوت وGPS ) والربط السحابي firebase 
+قسم السوفت وير (التطبيق والبوت و
+GPS )
+ والربط السحابي firebase 
                 ابرار المصري Abrar Almasry 
 قسم الهارد وير واختبار لكل قطعه على حدى
 وتصميم ثلاثي ابعاد 
